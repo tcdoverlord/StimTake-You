@@ -1,0 +1,36 @@
+# Distribution repository: installers are release assets, not Git blobs.
+*.exe
+*.msi
+*.dll
+*.zip
+*.7z
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+# Private application source and build output
+/StimTake-You-Desktop/
+/src/
+/target/
+/release/
+/dist/
+/redist/
+/BUILD-WINDOWS-RELEASE.cmd
+/TEST-STIMTAKE-RUNTIME.ps1
+/*.iss
+/Cargo.toml
+/Cargo.lock
+# Local app data and backups
+/Data/
+/Data-*/
+/Core_Packs/
+*.stimtakebackup
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local release staging, never commit this folder.
+/release-assets/
